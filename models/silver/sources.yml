@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: banking
+    database: JPMORGAN
+    schema: STAGING
+    tables:
+      - name: customers
+      - name: accounts
+      - name: branches
+      - name: cards
+      - name: merchants
+      - name: transactions
+      - name: loans
+      - name: loan_payments
+      - name: fraud_alert

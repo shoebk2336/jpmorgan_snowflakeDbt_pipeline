@@ -1,0 +1,16 @@
+name: 'jpmorgan_banking'
+version: '1.0.0'
+
+profile: 'First_snowflake'
+
+model-paths: ["models"]
+
+models:
+  jpmorgan_banking:
+    silver:
+      +materialized: view
+      +schema: silver
+
+    gold:
+      +materialized: table
+      +schema: gold
